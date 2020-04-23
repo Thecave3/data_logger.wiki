@@ -4,10 +4,19 @@ In the project, we refer to the user's state as __Current Dynamic State__, which
 
 ## Dynamic Signals
 In order to model the requested specifications, we designed 5 dynamic signals:
-1. __Idle__ : The analyzed data signals no movement.
-2. __Moving__ : Data suggests a walk movement pattern.
-3. __Falling__ : High spikes in the Data could mean the potential fall of the user.
-4. __WarmStop__ : While walking, the user stops in a reasonable amount of time.
-5. __ColdStop__ : While walking, the user stops immediately with no further response (May signal an attack)
+1. __Idle__: The analyzed data signals no movement.
+2. __Moving__: Data suggests a walk movement pattern.
+3. __Falling__: High spikes in the Data could mean the potential fall of the user.
+4. __WarmStop__: While walking, the user stops in a reasonable amount of time.
+5. __ColdStop__: While walking, the user stops immediately with no further response (May signal an attack)
 
 ## Dynamic State
+Currently, the user state is mapped through a DFA (Deterministic Finite Automata), where each state represents the current "action" the user is taking. We identify 4 fundamental states:
+1. __Steady__: User behavior is idle.
+2. __Walking__: User is currently walking
+3. __Falling__: User is currently falling
+4. __PAttack__: User may be experiencing an epilepsy attack anytime soon.
+
+The proposed DFA is shown in the figure
+![](https://drive.google.com/file/d/1VH0GhLku61b32KOxVISpQidGcAJjzNF_/view?usp=sharing)
+
