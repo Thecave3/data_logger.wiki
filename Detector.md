@@ -13,17 +13,16 @@ Currently, the user state is mapped through a DFA (Deterministic Finite Automata
 
 The proposed DFA is shown in the figure:
 
-[[/images/app_dfa.png]]
+[[/images/app_dfa_01.png]]
 
-The two colored states, namely _Falling_ and _PAttack_ are the states on which the alarm routine will be executed.
+The two coloured states, namely _Falling_ and _PAttack_ are the states on which the alarm routine will be executed.
 
 ## Dynamic Signals
 In order to model the requested specifications, we designed 5 dynamic signals:
 1. __Idle__: The analyzed data signals no movement.
 2. __Moving__: Data suggests a walk movement pattern.
 3. __Falling__: High spikes in the Data could mean the potential fall of the user.
-4. __WarmStop__: While walking, the user stops in a reasonable amount of time.
-5. __ColdStop__: While walking, the user stops immediately with no further response (May signal an attack)
+4. __ColdStop__: While walking, the user stops immediately with no further response (May signal an attack)
 
 ### Process input data
 In order to process the acceleration vector, We designed a confidence-based flexible pipeline, as shown in the following figure:
