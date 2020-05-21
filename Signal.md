@@ -15,9 +15,9 @@ As shown in the previous table, many signals may be extracted from the input set
 
 Input Data| Description |
 ----------|-------------|
-acceleration (calibrated)  | Acceleration force along the xyz local frame (including gravity) |
-linear acceleration        | Acceleration force along the xyz local frame (excluding gravity) |
-gravity vector             | Force of gravity along the xyz local frame |
+acceleration (calibrated)  | Acceleration force along the XYZ local frame (including gravity) |
+linear acceleration        | Acceleration force along the XYZ local frame (excluding gravity) |
+gravity vector             | Force of gravity along the XYZ local frame |
 
 
 
